@@ -1,0 +1,98 @@
+$date
+	Tue Apr 28 20:36:33 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module DataMemory_tb $end
+$var wire 32 ! memout [31:0] $end
+$var reg 32 " aluEXresult [31:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ memread $end
+$var reg 1 % memwrite $end
+$var reg 1 & rst $end
+$var reg 32 ' writedata [31:0] $end
+$scope module uut $end
+$var wire 32 ( aluEXresult [31:0] $end
+$var wire 1 # clk $end
+$var wire 1 $ memread $end
+$var wire 1 % memwrite $end
+$var wire 1 & rst $end
+$var wire 32 ) writedata [31:0] $end
+$var wire 32 * memout [31:0] $end
+$var integer 32 + i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b10000000000000 +
+b0 *
+b0 )
+b0 (
+b0 '
+1&
+0%
+0$
+0#
+b0 "
+b0 !
+$end
+#5000
+b10000000000000 +
+1#
+#10000
+0#
+1%
+b10101010101110111100110011011101 '
+b10101010101110111100110011011101 )
+b101 "
+b101 (
+0&
+#15000
+1#
+#20000
+0#
+1$
+0%
+#25000
+1#
+#30000
+0#
+b10010001101000101011001111000 '
+b10010001101000101011001111000 )
+b1010 "
+b1010 (
+1%
+0$
+#35000
+1#
+#40000
+0#
+1$
+0%
+#45000
+1#
+#50000
+0#
+b10100 "
+b10100 (
+1$
+#55000
+1#
+#60000
+0#
+#65000
+1#
+#70000
+0#
+#75000
+1#
+#80000
+0#

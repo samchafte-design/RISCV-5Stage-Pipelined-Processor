@@ -1,0 +1,149 @@
+$date
+	Tue Apr 28 21:03:35 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 32 ! if_id_pc4 [31:0] $end
+$var wire 32 " if_id_instr [31:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ rst $end
+$scope module test $end
+$var wire 1 # clk $end
+$var wire 32 % if_id_instr [31:0] $end
+$var wire 32 & if_id_pc4 [31:0] $end
+$var wire 1 $ rst $end
+$var wire 32 ' pc_out [31:0] $end
+$var wire 32 ( pc_next [31:0] $end
+$var wire 32 ) instr_out [31:0] $end
+$scope module mem $end
+$var wire 32 * instr [31:0] $end
+$var wire 32 + addr [31:0] $end
+$upscope $end
+$scope module pc $end
+$var wire 1 # clk $end
+$var wire 32 , pc_next [31:0] $end
+$var wire 1 $ rst $end
+$var reg 32 - pc [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 -
+b100 ,
+b0 +
+bx *
+bx )
+b100 (
+b0 '
+b100 &
+bx %
+1$
+0#
+bx "
+b100 !
+$end
+#5
+1#
+#10
+0#
+#12
+0$
+#15
+b1000 !
+b1000 &
+b1000 (
+b1000 ,
+b100 '
+b100 +
+b100 -
+1#
+#20
+0#
+#25
+b1100 !
+b1100 &
+b1100 (
+b1100 ,
+b1000 '
+b1000 +
+b1000 -
+1#
+#30
+0#
+#35
+b10000 !
+b10000 &
+b10000 (
+b10000 ,
+b1100 '
+b1100 +
+b1100 -
+1#
+#40
+0#
+#45
+b10100 !
+b10100 &
+b10100 (
+b10100 ,
+b10000 '
+b10000 +
+b10000 -
+1#
+#50
+0#
+#55
+b11000 !
+b11000 &
+b11000 (
+b11000 ,
+b10100 '
+b10100 +
+b10100 -
+1#
+#60
+0#
+#65
+b11100 !
+b11100 &
+b11100 (
+b11100 ,
+b11000 '
+b11000 +
+b11000 -
+1#
+#70
+0#
+#75
+b100000 !
+b100000 &
+b100000 (
+b100000 ,
+b11100 '
+b11100 +
+b11100 -
+1#
+#80
+0#
+#85
+b100100 !
+b100100 &
+b100100 (
+b100100 ,
+b100000 '
+b100000 +
+b100000 -
+1#
+#90
+0#
+#92
