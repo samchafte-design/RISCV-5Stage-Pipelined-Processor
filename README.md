@@ -58,4 +58,3 @@ Using **ModelSim**:
 
 ---
 
-## Project Structure
